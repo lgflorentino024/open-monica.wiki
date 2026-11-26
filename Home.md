@@ -3,7 +3,7 @@
 These markdown files were taken from the wiki branch of the [open-monica](https://github.com/lgflorentino024/open-monica) repo.
 
 
-[Alarm Functionality](AlarmFunctionality.md)
+[Alarm Functionality](AlarmFunctionality)
 
 [ASCII Client](ClientASCII.md)
 
